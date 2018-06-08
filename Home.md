@@ -1,5 +1,7 @@
 # Welcome to the DeepVioletTools wiki!
 
+The DeepVioletTools project is a reference project for [DeepViolet API](https://github.com/spoofzu/DeepViolet/wiki).  These reference tools demonstrate the feature of the DeepViolet API.  The tools project includes a command line reference for those that like scripting and a UI that can be run from the desktop.
+
 ## RUNNING FROM DESKTOP
 
 Simply double-click on the dvUI.jar on your desktop or launch the desktop application from the command line.  
