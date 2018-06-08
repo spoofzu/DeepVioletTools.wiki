@@ -1,6 +1,27 @@
-**Java Version**<br/>
-1.8+<br/>
-May run on other versions but it's not tested<p/>
-**Notes**<br/>
-TLS 1.3 is not currently supported
-<p/>
+Following are the requirements for DeepViolet.  
+
+## Eclipse IDE
+
+```
+Version: Oxygen.3a Release (4.7.3a)
+Build id: 20180405-1200`
+```
+## Maven
+
+```
+Apache Maven 3.5.3
+```
+
+## Java Version
+
+```
+Java 8+ *
+```
+
+## Notes
+
+```
+* TLS 1.3 not currently supported
+* Known to work on earlier versions of Java
+
+```
