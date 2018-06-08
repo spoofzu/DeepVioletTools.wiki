@@ -3,5 +3,5 @@
   * [Requirements](https://github.com/spoofzu/DeepVioletTools/wiki/Requirements)
   * [Build on Your Computer](https://github.com/spoofzu/DeepVioletTools/wiki/Build-on-Your-Computer)
   * [Development Rules & Guidelines](https://github.com/spoofzu/DeepViolet/wiki/Development-Rules-&-Guidelines)
-* [Features](TBD)
+* [Features](https://github.com/spoofzu/DeepViolet/wiki/Features)
 * [Frequently Asked Questions](TBD)
