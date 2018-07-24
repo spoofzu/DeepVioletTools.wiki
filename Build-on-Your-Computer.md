@@ -5,7 +5,7 @@ To build DeepVioletTools from the command line with Maven do the following from 
 mvn clean
 mvn install
 ```
-That's it nothing fancy.
+You will find the dvCMD.jar and dvUI.jar commands in your ${project.basedir}/target folder.  That's it, nothing fancy.
 
 ## Build DeepViolet reference cases from Eclipse
 
